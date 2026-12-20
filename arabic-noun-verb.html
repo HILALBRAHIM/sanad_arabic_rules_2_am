@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>الاسم والفعل – اللغة العربية، السنة الثانية متوسط</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Readex+Pro:wght@400;500;700&family=Tajawal:wght@400;500;700;800&family=Noto+Naskh+Arabic:wght@400;700&display=swap">
+<style>
+:root{
+  --bg:#eef3fa;--line:#cfdcf0;--margin:#e08a8a;--card:#ffffff;--ink:#1b2a4a;--mute:#56648a;--bd:#d5deef;
+  --n:#0b7f80;--nb:#d9f1f1;--p:#b4451f;--pb:#fbe5da;--m:#5b3fb0;--mb:#e9e2fa;--a:#9a6a00;--ab:#fbefc9;
+  --ok:#17803d;--okb:#dcf3e3;--no:#b3261e;--nob:#fbe0de;
+  box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#121a2e;--line:#1d2842;--margin:#7a3a46;--card:#1a2440;--ink:#e8eefc;--mute:#9fb0d6;--bd:#2c3a5e;
+  --n:#5fd3d4;--nb:#0f3a3c;--p:#ffa982;--pb:#42221a;--m:#bba6ff;--mb:#2d2452;--a:#f2c75c;--ab:#3d3112;
+  --ok:#6fdc97;--okb:#12341f;--no:#ff9f98;--nob:#431a18}}
+:root[data-theme="dark"]{
+  --bg:#121a2e;--line:#1d2842;--margin:#7a3a46;--card:#1a2440;--ink:#e8eefc;--mute:#9fb0d6;--bd:#2c3a5e;
+  --n:#5fd3d4;--nb:#0f3a3c;--p:#ffa982;--pb:#42221a;--m:#bba6ff;--mb:#2d2452;--a:#f2c75c;--ab:#3d3112;
+  --ok:#6fdc97;--okb:#12341f;--no:#ff9f98;--nob:#431a18}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background-color:var(--bg);color:var(--ink);font-family:var(--f);font-size:20px;line-height:2.3;word-spacing:.14em;
+  background-image:none}
+main{max-width:760px;margin:0 auto;padding:28px 60px 60px 16px}
+h1{font-family:var(--f);font-size:clamp(34px,7vw,52px);line-height:1.3;margin:12px 0 4px}
+h1 .n{color:var(--n)}h1 .v{color:var(--p)}
+.sub{color:var(--mute);margin:0 0 22px}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:18px 20px;margin:0 0 18px}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px}
+.tabs button{font:inherit;font-weight:700;border:2px solid var(--bd);background:var(--card);color:var(--ink);padding:6px 16px;border-radius:999px;cursor:pointer}
+.tabs button[aria-selected="true"]{color:#fff;border-color:transparent}
+.tabs button[data-k="n"][aria-selected="true"]{background:var(--n)}
+.tabs button[data-k="p"][aria-selected="true"]{background:var(--p)}
+.tabs button[data-k="m"][aria-selected="true"]{background:var(--m)}
+.tabs button[data-k="a"][aria-selected="true"]{background:var(--a)}
+button:focus-visible{outline:3px solid var(--m);outline-offset:2px}
+.panel h2{font-family:var(--f);font-size:28px;margin:0 0 6px}
+.panel p{margin:4px 0 10px}
+.panel ul{margin:6px 0 12px;padding-inline-start:22px}
+.ex{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0}
+.ex span{padding:2px 14px;border-radius:8px;font-weight:700}
+.panel[data-k="n"] .ex span,.panel[data-k="n"] mark{background:var(--nb);color:var(--n)}
+.panel[data-k="p"] .ex span,.panel[data-k="p"] mark{background:var(--pb);color:var(--p)}
+.panel[data-k="m"] .ex span,.panel[data-k="m"] mark{background:var(--mb);color:var(--m)}
+.panel[data-k="a"] .ex span,.panel[data-k="a"] mark{background:var(--ab);color:var(--a)}
+mark{padding:0 6px;border-radius:6px;font-weight:700}
+.tip{border-inline-start:5px solid var(--n);padding:6px 12px;background:var(--nb);border-radius:8px;margin-top:10px}
+h2.sec{font-family:var(--f);font-size:30px;margin:26px 0 8px}
+.prog{height:10px;background:var(--line);border-radius:6px;overflow:hidden;margin:6px 0 14px}
+.prog i{display:block;height:100%;width:0;background:var(--n);transition:width .3s}
+.q{font-family:var(--f);font-size:clamp(24px,5vw,32px);line-height:2;margin:6px 0 12px}
+.q mark{background:var(--ab);color:var(--ink);outline:2px dashed var(--mute);outline-offset:2px}
+.opts{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+.opts button{font:inherit;font-weight:700;padding:10px 6px;border-radius:12px;border:2px solid var(--bd);background:var(--card);color:var(--ink);cursor:pointer}
+.opts button:disabled{cursor:default}
+.opts .right{background:var(--okb);border-color:var(--ok);color:var(--ok)}
+.opts .wrong{background:var(--nob);border-color:var(--no);color:var(--no)}
+.fb{min-height:3.6em;margin:12px 0 4px;padding:8px 12px;border-radius:10px}
+.fb.ok{background:var(--okb);color:var(--ok)}.fb.no{background:var(--nob);color:var(--no)}
+.go{font:inherit;font-weight:800;background:var(--ink);color:var(--bg);border:0;border-radius:12px;padding:8px 22px;cursor:pointer}
+.mode{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:10px}.mode button{font:inherit;font-weight:700;border:2px solid var(--bd);background:var(--card);color:var(--ink);padding:4px 14px;border-radius:999px;cursor:pointer}.mode button[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.go[hidden]{display:none}
+.score{font-size:22px;font-weight:800}
+.stats{display:flex;justify-content:space-between;color:var(--mute);font-weight:500}
+@media (max-width:520px){main{padding-inline:12px 56px}.opts{grid-template-columns:1fr 1fr}}
+
+:root{--f:"Readex Pro",Tajawal,"Segoe UI",Tahoma,sans-serif}
+main{max-width:720px;padding:28px 16px 60px}
+p,li,td,.fb{text-align:right}
+.tg{display:flex;gap:6px;flex-wrap:wrap;margin:8px 0}.tg button{font:inherit;font-weight:700;border:2px solid var(--bd);background:var(--card);color:var(--ink);padding:2px 14px;border-radius:999px;cursor:pointer}.tg button[aria-pressed="true"]{background:var(--ink);color:var(--bg)}
+.rd select{font:inherit;padding:2px 8px;border-radius:10px;border:2px solid var(--bd);background:var(--card);color:var(--ink)}
+#rdn{min-height:0;padding:0 12px}#rdn:empty{display:none}
+/*PM*/
+#pa{display:none}
+@media print{
+  body{background:#fff!important;color:#000!important;font-size:14px;line-height:2.1;word-spacing:.1em}
+  main>*:not(#pa){display:none!important}
+  #pa{display:block!important;max-width:none}
+  #pa *{background:transparent!important;color:#000!important;border-color:#000!important;box-shadow:none!important}
+  #pa h1{font-size:24px;margin:0 0 6px}#pa h2{font-size:19px;margin:14px 0 6px}#pa h3{font-size:16px;margin:8px 0 2px}
+  .pq{break-inside:avoid;margin:0 0 8px}.pb{break-before:page}
+  #pa .card{border:1px solid #000;border-radius:8px;padding:4px 12px;margin:0 0 10px}
+  #pa table{border-collapse:collapse;width:100%;min-width:0;font-size:12px}#pa th,#pa td{border:1px solid #000;padding:3px 6px;vertical-align:top}
+  #pa mark,#pa .chips span,#pa .ex span{border:1px solid #000;padding:0 6px;border-radius:6px}
+  #pa .step{display:block;margin:4px 0}#pa .num{display:inline-block;border:1px solid #000;border-radius:50%;width:24px;text-align:center;margin-inline-end:6px}
+}
+</style>
+</head>
+<body>
+<main>
+  <h1>الفرق بين <span class="n">الاسم</span> و<span class="v">الفعل</span></h1>
+  <div class="tg" id="ft" aria-label="نوع الخط"><button data-f="r" aria-pressed="true">خَطٌّ مُرِيحٌ</button><button data-f="t" aria-pressed="false">خَطٌّ بَسِيطٌ</button><button data-f="n" aria-pressed="false">خَطُّ النَّسْخِ</button></div>
+  <p class="sub">السنة الثانية متوسط · اللغة العربية · تعلّم القاعدة ثم جرّب نفسك</p>
+
+  <section class="card" aria-label="الدرس">
+    <div class="tabs" role="tablist" id="tabs">
+      <button role="tab" data-k="n" aria-selected="true">الاسم</button>
+      <button role="tab" data-k="p" aria-selected="false">الفعل الماضي</button>
+      <button role="tab" data-k="m" aria-selected="false">الفعل المضارع</button>
+      <button role="tab" data-k="a" aria-selected="false">فعل الأمر</button>
+    </div>
+    <div id="panel" class="panel" role="tabpanel"></div>
+  </section>
+
+  <section class="card">
+    <strong>قاعدة سريعة:</strong> جرّب أن تضيف <mark style="background:var(--nb);color:var(--n)">ال</mark> أو <mark style="background:var(--nb);color:var(--n)">تنوين</mark> إلى الكلمة، فإن قبلتهما فهي اسم. وإن دلّت على حدث مرتبط بزمن فهي فعل: ثم اسأل: وقع؟ (ماضٍ) يقع الآن أو سيقع؟ (مضارع) يُطلب وقوعه؟ (أمر).
+  </section>
+
+  <h2 class="sec">اختبر نفسك</h2>
+  <section class="card" id="quiz" aria-live="polite">
+    <div class="mode" id="mode"><button data-n="10">10 أسئلة</button><button data-n="25">25 سؤالًا</button><button data-n="50">50 سؤالًا</button><button data-n="100">100 سؤال</button></div>
+    <div class="stats"><span id="num"></span><span id="sc"></span></div>
+    <div class="prog"><i id="bar"></i></div>
+    <div class="q" id="q"></div>
+    <div class="opts" id="opts"></div>
+    <div class="fb" id="fb"></div>
+    <button class="go" id="next" hidden>التالي</button>
+  </section>
+</main>
+
+<script>
+var LESSON={
+n:{t:"الاسم",d:"الاسم كلمة تدل على إنسان أو حيوان أو نبات أو جماد أو مكان أو صفة، ولا تدل على زمن.",
+ ex:["أحمدُ","مدرسةٌ","القلمُ","الحديقةِ","جميلٌ"],
+ s:["تقبل «ال» التعريف: كتاب ← الكتاب.","تقبل التنوين: كتابٌ، كتابًا، كتابٍ.","يدخل عليها حرف الجر: في الدارِ، إلى المدرسةِ.","تقبل النداء: يا وليدُ."],
+ tip:"الاسم لا يرتبط بزمن: «شجرة» ليست في الماضي ولا في المضارع."},
+p:{t:"الفعل الماضي",d:"فعل يدل على حدث وقع وانتهى قبل زمن التكلم.",
+ ex:["كتبَ","ذهبَ","نجحتْ","قرأتُ","لعبوا"],
+ s:["تتصل به تاء الفاعل: كتبتُ، ذهبتَ.","تتصل به تاء التأنيث الساكنة: نجحتْ، كتبتْ.","يقبل «قد» قبله: قد كتبَ.","يكون مبنيًا على الفتح غالبًا: جلسَ."],
+ tip:"سؤال المفتاح: هل انتهى الحدث؟ إن كان نعم فالفعل ماضٍ."},
+m:{t:"الفعل المضارع",d:"فعل يدل على حدث يقع الآن أو سيقع في المستقبل.",
+ ex:["يكتبُ","تذهبُ","أقرأُ","نلعبُ","سأسافرُ"],
+ s:["يبدأ بأحد حروف المضارعة: أ، ن، ي، ت (أنيت).","تدخل عليه السين وسوف: سيكتبُ، سوف يكتبُ.","تدخل عليه «لم»: لم يكتبْ.","غالبًا يكون مرفوعًا بالضمة: يلعبُ."],
+ tip:"أول الفعل أحد حروف «أنيت»، وقبله يصح أن تقول «لم»."},
+a:{t:"فعل الأمر",d:"فعل يطلب به حصول شيء في المستقبل.",
+ ex:["اكتبْ","اذهبْ","اجتهدْ","تعلّمْ","اقرأي"],
+ s:["يدل على الطلب: اجتهدْ في دروسك.","يقبل ياء المخاطبة: اكتبي، اقرأي.","يقبل نون التوكيد: اكتبَنّ.","يكون مبنيًا على السكون غالبًا: اكتبْ."],
+ tip:"إن كان طلبًا ويقبل ياء المخاطبة فهو فعل أمر."}
+};
+var tabs=document.getElementById("tabs"),panel=document.getElementById("panel");
+function show(k){
+  var L=LESSON[k];panel.setAttribute("data-k",k);
+  tabs.querySelectorAll("button").forEach(function(b){b.setAttribute("aria-selected",b.dataset.k===k)});
+  panel.innerHTML="<h2>"+L.t+"</h2><p>"+L.d+"</p><div class='ex'>"+L.ex.map(function(x){return"<span>"+x+"</span>"}).join("")+
+   "</div><p><strong>علاماته:</strong></p><ul>"+L.s.map(function(x){return"<li>"+x+"</li>"}).join("")+"</ul><div class='tip'>"+L.tip+"</div>";
+}
+tabs.addEventListener("click",function(e){var b=e.target.closest("button");if(b)show(b.dataset.k)});
+show("n");
+
+var NAMES={n:"اسم",p:"فعل ماضٍ",m:"فعل مضارع",a:"فعل أمر"};
+var Q=[["الولدُ", "[[الولدُ]] يحبُّ القراءةَ.", "n", "«الولدُ» اسم: يقبل «ال» أو التنوين أو حرف الجر، ولا يدل على زمن."],
+["الحديقةِ", "ذهبنا إلى [[الحديقةِ]] صباحًا.", "n", "«الحديقةِ» اسم: يقبل «ال» أو التنوين أو حرف الجر، ولا يدل على زمن."],
+["كتابًا", "اشتريتُ [[كتابًا]] جديدًا.", "n", "«كتابًا» اسم: يقبل «ال» أو التنوين أو حرف الجر، ولا يدل على زمن."],
+["القمرُ", "[[القمرُ]] يضيء الليلَ.", "n", "«القمرُ» اسم: يقبل «ال» أو التنوين أو حرف الجر، ولا يدل على زمن."],
+["سيارةٌ", "هذه [[سيارةٌ]] سريعةٌ.", "n", "«سيارةٌ» اسم: يقبل «ال» أو التنوين أو حرف الجر، ولا يدل على زمن."],
+["المعلمُ", "وصلَ [[المعلمُ]] مبكرًا.", "n", "«المعلمُ» اسم: يقبل «ال» أو التنوين أو حرف الجر، ولا يدل على زمن."],
+["الطريقِ", "مشينا في [[الطريقِ]] الطويلِ.", "n", "«الطريقِ» اسم: يقبل «ال» أو التنوين أو حرف الجر، ولا يدل على زمن."],
+["جميلةٌ", "الوردةُ [[جميلةٌ]] جدًّا.", "n", "«جميلةٌ» اسم: يقبل «ال» أو التنوين أو حرف الجر، ولا يدل على زمن."],
+["البحرِ", "يسبحُ السمكُ في [[البحرِ]].", "n", "«البحرِ» اسم: يقبل «ال» أو التنوين أو حرف الجر، ولا يدل على زمن."],
+["التلميذةَ", "كرّمتِ المديرةُ [[التلميذةَ]] المجتهدةَ.", "n", "«التلميذةَ» اسم: يقبل «ال» أو التنوين أو حرف الجر، ولا يدل على زمن."],
+["الشجرةُ", "[[الشجرةُ]] مثمرةٌ.", "n", "«الشجرةُ» اسم: يقبل «ال» أو التنوين أو حرف الجر، ولا يدل على زمن."],
+["الطاولةِ", "وضعتُ الكتابَ على [[الطاولةِ]].", "n", "«الطاولةِ» اسم: يقبل «ال» أو التنوين أو حرف الجر، ولا يدل على زمن."],
+["بيتٌ", "هذا [[بيتٌ]] واسعٌ.", "n", "«بيتٌ» اسم: يقبل «ال» أو التنوين أو حرف الجر، ولا يدل على زمن."],
+["الوطنَ", "أحبُّ [[الوطنَ]] كثيرًا.", "n", "«الوطنَ» اسم: يقبل «ال» أو التنوين أو حرف الجر، ولا يدل على زمن."],
+["وليدُ", "يا [[وليدُ]]، تعالَ إلى هنا.", "n", "«وليدُ» اسم: يقبل «ال» أو التنوين أو حرف الجر، ولا يدل على زمن."],
+["الأطفالُ", "ذهبَ [[الأطفالُ]] إلى الملعبِ.", "n", "«الأطفالُ» اسم: يقبل «ال» أو التنوين أو حرف الجر، ولا يدل على زمن."],
+["الماءُ", "[[الماءُ]] سرُّ الحياةِ.", "n", "«الماءُ» اسم: يقبل «ال» أو التنوين أو حرف الجر، ولا يدل على زمن."],
+["معطفًا", "لبستُ [[معطفًا]] دافئًا.", "n", "«معطفًا» اسم: يقبل «ال» أو التنوين أو حرف الجر، ولا يدل على زمن."],
+["مدينةً", "زرنا [[مدينةً]] ساحليةً.", "n", "«مدينةً» اسم: يقبل «ال» أو التنوين أو حرف الجر، ولا يدل على زمن."],
+["الصدقُ", "[[الصدقُ]] منجاةٌ.", "n", "«الصدقُ» اسم: يقبل «ال» أو التنوين أو حرف الجر، ولا يدل على زمن."],
+["المكتبةِ", "قرأتُ في [[المكتبةِ]] ساعةً.", "n", "«المكتبةِ» اسم: يقبل «ال» أو التنوين أو حرف الجر، ولا يدل على زمن."],
+["صوتًا", "سمعتُ [[صوتًا]] عاليًا.", "n", "«صوتًا» اسم: يقبل «ال» أو التنوين أو حرف الجر، ولا يدل على زمن."],
+["الجزائرُ", "[[الجزائرُ]] بلدٌ جميلٌ.", "n", "«الجزائرُ» اسم: يقبل «ال» أو التنوين أو حرف الجر، ولا يدل على زمن."],
+["قلمٌ", "هذا [[قلمٌ]] أزرقُ.", "n", "«قلمٌ» اسم: يقبل «ال» أو التنوين أو حرف الجر، ولا يدل على زمن."],
+["تفاحةً", "أكلتُ [[تفاحةً]] لذيذةً.", "n", "«تفاحةً» اسم: يقبل «ال» أو التنوين أو حرف الجر، ولا يدل على زمن."],
+["كتبَ", "[[كتبَ]] الطالبُ الدرسَ.", "p", "«كتبَ» فعل ماضٍ: يدل على حدث انتهى، ويقبل تاء الفاعل أو تاء التأنيث الساكنة."],
+["ذهبتْ", "[[ذهبتْ]] ليلى إلى السوقِ.", "p", "«ذهبتْ» فعل ماضٍ: يدل على حدث انتهى، ويقبل تاء الفاعل أو تاء التأنيث الساكنة."],
+["أكلَ", "[[أكلَ]] الولدُ فطورَه.", "p", "«أكلَ» فعل ماضٍ: يدل على حدث انتهى، ويقبل تاء الفاعل أو تاء التأنيث الساكنة."],
+["فتحَ", "[[فتحَ]] أبي البابَ.", "p", "«فتحَ» فعل ماضٍ: يدل على حدث انتهى، ويقبل تاء الفاعل أو تاء التأنيث الساكنة."],
+["رجعَ", "[[رجعَ]] أخي من المدرسةِ.", "p", "«رجعَ» فعل ماضٍ: يدل على حدث انتهى، ويقبل تاء الفاعل أو تاء التأنيث الساكنة."],
+["سمعتُ", "[[سمعتُ]] أذانَ الفجرِ.", "p", "«سمعتُ» فعل ماضٍ: يدل على حدث انتهى، ويقبل تاء الفاعل أو تاء التأنيث الساكنة."],
+["جلسَ", "[[جلسَ]] الضيفُ في الصالونِ.", "p", "«جلسَ» فعل ماضٍ: يدل على حدث انتهى، ويقبل تاء الفاعل أو تاء التأنيث الساكنة."],
+["نامَ", "[[نامَ]] الطفلُ مبكرًا.", "p", "«نامَ» فعل ماضٍ: يدل على حدث انتهى، ويقبل تاء الفاعل أو تاء التأنيث الساكنة."],
+["شربتُ", "[[شربتُ]] كأسَ حليبٍ.", "p", "«شربتُ» فعل ماضٍ: يدل على حدث انتهى، ويقبل تاء الفاعل أو تاء التأنيث الساكنة."],
+["ساعدَ", "[[ساعدَ]] الابنُ أمَّه.", "p", "«ساعدَ» فعل ماضٍ: يدل على حدث انتهى، ويقبل تاء الفاعل أو تاء التأنيث الساكنة."],
+["وصلتْ", "[[وصلتْ]] الحافلةُ متأخرةً.", "p", "«وصلتْ» فعل ماضٍ: يدل على حدث انتهى، ويقبل تاء الفاعل أو تاء التأنيث الساكنة."],
+["تعلّمَ", "[[تعلّمَ]] التلميذُ القاعدةَ.", "p", "«تعلّمَ» فعل ماضٍ: يدل على حدث انتهى، ويقبل تاء الفاعل أو تاء التأنيث الساكنة."],
+["لعبوا", "[[لعبوا]] كرةَ القدمِ أمسِ.", "p", "«لعبوا» فعل ماضٍ: يدل على حدث انتهى، ويقبل تاء الفاعل أو تاء التأنيث الساكنة."],
+["خرجَ", "[[خرجَ]] الأستاذُ من القسمِ.", "p", "«خرجَ» فعل ماضٍ: يدل على حدث انتهى، ويقبل تاء الفاعل أو تاء التأنيث الساكنة."],
+["قالَ", "[[قالَ]] المعلمُ كلمةً مفيدةً.", "p", "«قالَ» فعل ماضٍ: يدل على حدث انتهى، ويقبل تاء الفاعل أو تاء التأنيث الساكنة."],
+["ركضَ", "[[ركضَ]] الأولادُ في الساحةِ.", "p", "«ركضَ» فعل ماضٍ: يدل على حدث انتهى، ويقبل تاء الفاعل أو تاء التأنيث الساكنة."],
+["رسمتْ", "[[رسمتْ]] أختي لوحةً جميلةً.", "p", "«رسمتْ» فعل ماضٍ: يدل على حدث انتهى، ويقبل تاء الفاعل أو تاء التأنيث الساكنة."],
+["حفظتُ", "[[حفظتُ]] القصيدةَ البارحةَ.", "p", "«حفظتُ» فعل ماضٍ: يدل على حدث انتهى، ويقبل تاء الفاعل أو تاء التأنيث الساكنة."],
+["سافرَ", "[[سافرَ]] جدّي إلى وهرانَ.", "p", "«سافرَ» فعل ماضٍ: يدل على حدث انتهى، ويقبل تاء الفاعل أو تاء التأنيث الساكنة."],
+["نظّفَ", "[[نظّفَ]] العاملُ الشارعَ.", "p", "«نظّفَ» فعل ماضٍ: يدل على حدث انتهى، ويقبل تاء الفاعل أو تاء التأنيث الساكنة."],
+["انتصرَ", "[[انتصرَ]] الفريقُ في المباراةِ.", "p", "«انتصرَ» فعل ماضٍ: يدل على حدث انتهى، ويقبل تاء الفاعل أو تاء التأنيث الساكنة."],
+["ضحكتْ", "[[ضحكتْ]] الطفلةُ كثيرًا.", "p", "«ضحكتْ» فعل ماضٍ: يدل على حدث انتهى، ويقبل تاء الفاعل أو تاء التأنيث الساكنة."],
+["زرتُ", "[[زرتُ]] جدّتي الأسبوعَ الماضي.", "p", "«زرتُ» فعل ماضٍ: يدل على حدث انتهى، ويقبل تاء الفاعل أو تاء التأنيث الساكنة."],
+["بدأَ", "[[بدأَ]] الامتحانُ صباحًا.", "p", "«بدأَ» فعل ماضٍ: يدل على حدث انتهى، ويقبل تاء الفاعل أو تاء التأنيث الساكنة."],
+["سقطَ", "[[سقطَ]] المطرُ ليلًا.", "p", "«سقطَ» فعل ماضٍ: يدل على حدث انتهى، ويقبل تاء الفاعل أو تاء التأنيث الساكنة."],
+["يقرأُ", "[[يقرأُ]] أخي القصةَ الآن.", "m", "«يقرأُ» فعل مضارع: يدل على حدث يقع الآن أو سيقع، ويقبل «لم» أو السين."],
+["تلعبُ", "[[تلعبُ]] البنتُ في الحديقةِ.", "m", "«تلعبُ» فعل مضارع: يدل على حدث يقع الآن أو سيقع، ويقبل «لم» أو السين."],
+["أكتبُ", "[[أكتبُ]] رسالةً إلى صديقي.", "m", "«أكتبُ» فعل مضارع: يدل على حدث يقع الآن أو سيقع، ويقبل «لم» أو السين."],
+["نذهبُ", "[[نذهبُ]] كلَّ جمعةٍ إلى الشاطئِ.", "m", "«نذهبُ» فعل مضارع: يدل على حدث يقع الآن أو سيقع، ويقبل «لم» أو السين."],
+["يرسمُ", "[[يرسمُ]] الفنانُ لوحةً.", "m", "«يرسمُ» فعل مضارع: يدل على حدث يقع الآن أو سيقع، ويقبل «لم» أو السين."],
+["تأكلُ", "[[تأكلُ]] القطةُ السمكَ.", "m", "«تأكلُ» فعل مضارع: يدل على حدث يقع الآن أو سيقع، ويقبل «لم» أو السين."],
+["يسافرُ", "[[يسافرُ]] أبي غدًا.", "m", "«يسافرُ» فعل مضارع: يدل على حدث يقع الآن أو سيقع، ويقبل «لم» أو السين."],
+["أسمعُ", "[[أسمعُ]] صوتَ العصافيرِ.", "m", "«أسمعُ» فعل مضارع: يدل على حدث يقع الآن أو سيقع، ويقبل «لم» أو السين."],
+["نحفظُ", "[[نحفظُ]] الدرسَ معًا.", "m", "«نحفظُ» فعل مضارع: يدل على حدث يقع الآن أو سيقع، ويقبل «لم» أو السين."],
+["يجلسُ", "[[يجلسُ]] الشيخُ تحتَ الشجرةِ.", "m", "«يجلسُ» فعل مضارع: يدل على حدث يقع الآن أو سيقع، ويقبل «لم» أو السين."],
+["تدرسُ", "[[تدرسُ]] أختي في المكتبةِ.", "m", "«تدرسُ» فعل مضارع: يدل على حدث يقع الآن أو سيقع، ويقبل «لم» أو السين."],
+["يفتحُ", "[[يفتحُ]] الحارسُ البوابةَ.", "m", "«يفتحُ» فعل مضارع: يدل على حدث يقع الآن أو سيقع، ويقبل «لم» أو السين."],
+["سيعودُ", "[[سيعودُ]] أبي مساءً.", "m", "«سيعودُ» فعل مضارع: يدل على حدث يقع الآن أو سيقع، ويقبل «لم» أو السين."],
+["تنامُ", "[[تنامُ]] الطيورُ في أعشاشِها.", "m", "«تنامُ» فعل مضارع: يدل على حدث يقع الآن أو سيقع، ويقبل «لم» أو السين."],
+["يركضُ", "[[يركضُ]] الولدُ نحوَ المدرسةِ.", "m", "«يركضُ» فعل مضارع: يدل على حدث يقع الآن أو سيقع، ويقبل «لم» أو السين."],
+["أزورُ", "[[أزورُ]] عمّي كلَّ شهرٍ.", "m", "«أزورُ» فعل مضارع: يدل على حدث يقع الآن أو سيقع، ويقبل «لم» أو السين."],
+["نساعدُ", "[[نساعدُ]] المحتاجينَ دائمًا.", "m", "«نساعدُ» فعل مضارع: يدل على حدث يقع الآن أو سيقع، ويقبل «لم» أو السين."],
+["يشربُ", "[[يشربُ]] الجملُ الماءَ.", "m", "«يشربُ» فعل مضارع: يدل على حدث يقع الآن أو سيقع، ويقبل «لم» أو السين."],
+["تحبُّ", "[[تحبُّ]] أمي الأزهارَ.", "m", "«تحبُّ» فعل مضارع: يدل على حدث يقع الآن أو سيقع، ويقبل «لم» أو السين."],
+["يعملُ", "[[يعملُ]] الفلاحُ في الحقلِ.", "m", "«يعملُ» فعل مضارع: يدل على حدث يقع الآن أو سيقع، ويقبل «لم» أو السين."],
+["سأكتبُ", "[[سأكتبُ]] الواجبَ بعدَ العشاءِ.", "m", "«سأكتبُ» فعل مضارع: يدل على حدث يقع الآن أو سيقع، ويقبل «لم» أو السين."],
+["يضحكُ", "[[يضحكُ]] الطفلُ لما يرى المهرّجَ.", "m", "«يضحكُ» فعل مضارع: يدل على حدث يقع الآن أو سيقع، ويقبل «لم» أو السين."],
+["أنجحُ", "سوفَ [[أنجحُ]] إن اجتهدتُ.", "m", "«أنجحُ» فعل مضارع: يدل على حدث يقع الآن أو سيقع، ويقبل «لم» أو السين."],
+["تخرجُ", "[[تخرجُ]] الشمسُ كلَّ صباحٍ.", "m", "«تخرجُ» فعل مضارع: يدل على حدث يقع الآن أو سيقع، ويقبل «لم» أو السين."],
+["تقرأُ", "[[تقرأُ]] أمي الجريدةَ.", "m", "«تقرأُ» فعل مضارع: يدل على حدث يقع الآن أو سيقع، ويقبل «لم» أو السين."],
+["اجلسْ", "[[اجلسْ]] في مكانِكَ.", "a", "«اجلسْ» فعل أمر: يدل على طلب حصول الفعل، ويقبل ياء المخاطبة ونون التوكيد."],
+["افتحْ", "[[افتحْ]] الكتابَ.", "a", "«افتحْ» فعل أمر: يدل على طلب حصول الفعل، ويقبل ياء المخاطبة ونون التوكيد."],
+["اقرأْ", "[[اقرأْ]] الدرسَ بصوتٍ عالٍ.", "a", "«اقرأْ» فعل أمر: يدل على طلب حصول الفعل، ويقبل ياء المخاطبة ونون التوكيد."],
+["اسمعْ", "[[اسمعْ]] نصيحةَ والدِكَ.", "a", "«اسمعْ» فعل أمر: يدل على طلب حصول الفعل، ويقبل ياء المخاطبة ونون التوكيد."],
+["اكتبْ", "[[اكتبْ]] اسمَكَ على الورقةِ.", "a", "«اكتبْ» فعل أمر: يدل على طلب حصول الفعل، ويقبل ياء المخاطبة ونون التوكيد."],
+["ساعدْ", "[[ساعدْ]] زميلَكَ في الحلِّ.", "a", "«ساعدْ» فعل أمر: يدل على طلب حصول الفعل، ويقبل ياء المخاطبة ونون التوكيد."],
+["احفظْ", "[[احفظْ]] القصيدةَ جيدًا.", "a", "«احفظْ» فعل أمر: يدل على طلب حصول الفعل، ويقبل ياء المخاطبة ونون التوكيد."],
+["كلْ", "[[كلْ]] طعامَكَ بهدوءٍ.", "a", "«كلْ» فعل أمر: يدل على طلب حصول الفعل، ويقبل ياء المخاطبة ونون التوكيد."],
+["اشربْ", "[[اشربْ]] الماءَ يا بنيّ.", "a", "«اشربْ» فعل أمر: يدل على طلب حصول الفعل، ويقبل ياء المخاطبة ونون التوكيد."],
+["ارسمْ", "[[ارسمْ]] شجرةً كبيرةً.", "a", "«ارسمْ» فعل أمر: يدل على طلب حصول الفعل، ويقبل ياء المخاطبة ونون التوكيد."],
+["نظّفْ", "[[نظّفْ]] غرفتَكَ.", "a", "«نظّفْ» فعل أمر: يدل على طلب حصول الفعل، ويقبل ياء المخاطبة ونون التوكيد."],
+["اذهبْ", "[[اذهبْ]] إلى المدرسةِ مبكرًا.", "a", "«اذهبْ» فعل أمر: يدل على طلب حصول الفعل، ويقبل ياء المخاطبة ونون التوكيد."],
+["اصبرْ", "[[اصبرْ]] على الصعابِ.", "a", "«اصبرْ» فعل أمر: يدل على طلب حصول الفعل، ويقبل ياء المخاطبة ونون التوكيد."],
+["اسألْ", "[[اسألْ]] أستاذَكَ عمّا لا تفهمُ.", "a", "«اسألْ» فعل أمر: يدل على طلب حصول الفعل، ويقبل ياء المخاطبة ونون التوكيد."],
+["رتّبْ", "[[رتّبْ]] كتبَكَ قبلَ النومِ.", "a", "«رتّبْ» فعل أمر: يدل على طلب حصول الفعل، ويقبل ياء المخاطبة ونون التوكيد."],
+["أطعْ", "[[أطعْ]] والديكَ.", "a", "«أطعْ» فعل أمر: يدل على طلب حصول الفعل، ويقبل ياء المخاطبة ونون التوكيد."],
+["تذكّرْ", "[[تذكّرْ]] قولَ المعلمِ.", "a", "«تذكّرْ» فعل أمر: يدل على طلب حصول الفعل، ويقبل ياء المخاطبة ونون التوكيد."],
+["انتبهْ", "[[انتبهْ]] إلى الشرحِ.", "a", "«انتبهْ» فعل أمر: يدل على طلب حصول الفعل، ويقبل ياء المخاطبة ونون التوكيد."],
+["ابتعدْ", "[[ابتعدْ]] عن الكسلِ.", "a", "«ابتعدْ» فعل أمر: يدل على طلب حصول الفعل، ويقبل ياء المخاطبة ونون التوكيد."],
+["قفْ", "[[قفْ]] عند الإشارةِ الحمراءِ.", "a", "«قفْ» فعل أمر: يدل على طلب حصول الفعل، ويقبل ياء المخاطبة ونون التوكيد."],
+["ارجعْ", "[[ارجعْ]] إلى البيتِ قبلَ المغربِ.", "a", "«ارجعْ» فعل أمر: يدل على طلب حصول الفعل، ويقبل ياء المخاطبة ونون التوكيد."],
+["اغسلْ", "[[اغسلْ]] يديكَ قبلَ الأكلِ.", "a", "«اغسلْ» فعل أمر: يدل على طلب حصول الفعل، ويقبل ياء المخاطبة ونون التوكيد."],
+["استمعْ", "[[استمعْ]] إلى المعلمِ جيدًا.", "a", "«استمعْ» فعل أمر: يدل على طلب حصول الفعل، ويقبل ياء المخاطبة ونون التوكيد."],
+["ذاكرْ", "[[ذاكرْ]] دروسَكَ كلَّ يومٍ.", "a", "«ذاكرْ» فعل أمر: يدل على طلب حصول الفعل، ويقبل ياء المخاطبة ونون التوكيد."],
+["تعلّمْ", "[[تعلّمْ]] من أخطائِكَ.", "a", "«تعلّمْ» فعل أمر: يدل على طلب حصول الفعل، ويقبل ياء المخاطبة ونون التوكيد."]];
+function shuffle(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t}return a}
+var order,i,score,done;
+var el=function(id){return document.getElementById(id)};
+var N=10;
+function start(n){if(n)N=n;el("mode").querySelectorAll("button").forEach(function(b){b.setAttribute("aria-pressed",+b.dataset.n===N)});order=shuffle(Q).slice(0,N);i=0;score=0;load()}
+function load(){
+  done=false;var r=order[i];
+  el("num").textContent="السؤال "+(i+1)+" من "+order.length;
+  el("sc").textContent="النقاط: "+score;
+  el("bar").style.width=(i/order.length*100)+"%";
+  var html=r[1].replace("[[","<mark>").replace("]]","</mark>");
+  el("q").innerHTML=html;
+  el("opts").innerHTML=["n","p","m","a"].map(function(k){return"<button data-k='"+k+"'>"+NAMES[k]+"</button>"}).join("");
+  el("fb").textContent="";el("fb").className="fb";el("next").hidden=true;
+}
+el("opts").addEventListener("click",function(e){
+  var b=e.target.closest("button");if(!b||done)return;done=true;
+  var r=order[i],ok=b.dataset.k===r[2];
+  if(ok)score++;
+  el("opts").querySelectorAll("button").forEach(function(x){
+    x.disabled=true;
+    if(x.dataset.k===r[2])x.classList.add("right");
+    else if(x===b)x.classList.add("wrong")});
+  el("fb").className="fb "+(ok?"ok":"no");
+  el("fb").textContent=(ok?"أحسنت! ":"الجواب الصحيح: "+NAMES[r[2]]+". ")+r[3];
+  el("sc").textContent="النقاط: "+score;
+  el("next").hidden=false;
+  el("next").textContent=(i===order.length-1)?"عرض النتيجة":"التالي";
+  el("next").focus();
+});
+el("next").addEventListener("click",function(){
+  if(i<order.length-1){i++;load();return}
+  el("bar").style.width="100%";
+  var pct=Math.round(score/order.length*100);
+  var msg=pct>=85?"ممتاز! أتقنتَ التفريق بين الاسم والفعل.":pct>=60?"جيد! راجع علامات الأزمنة وأعد المحاولة.":"لا بأس، اقرأ الدرس مرة أخرى ثم حاول من جديد.";
+  el("q").innerHTML="<span class='score'>"+score+" / "+order.length+"</span><br>"+msg;
+  el("opts").innerHTML="";el("fb").textContent="";el("fb").className="fb";
+  el("next").textContent="إعادة الاختبار";el("next").hidden=false;
+  el("next").onclick=function(){el("next").onclick=null;start()};
+});
+el("mode").addEventListener("click",function(e){var b=e.target.closest("button");if(b)start(+b.dataset.n)});
+start(10);
+
+(function(){
+var $=function(i){return document.getElementById(i)};
+var FS={r:'"Readex Pro",Tajawal,"Segoe UI",Tahoma,sans-serif',t:'Tajawal,"Segoe UI",Tahoma,sans-serif',n:'"Noto Naskh Arabic","Traditional Arabic",serif'};
+$("ft").addEventListener("click",function(e){var b=e.target.closest("button");if(!b)return;
+  document.documentElement.style.setProperty("--f",FS[b.dataset.f]);
+  $("ft").querySelectorAll("button").forEach(function(x){x.setAttribute("aria-pressed",x===b)})});
+})();
+
+/*PM*/
+(function(){
+var $=function(i){return document.getElementById(i)},LT=["أ","ب","ج","د"];
+function items(){
+  if(typeof QS!=="undefined")return QS.map(function(x){return{p:x.p,s:x.s,o:x.o,e:x.e}});
+  if(typeof build==="function"&&typeof Q!=="undefined")return Q.map(function(r){var o=build(r);return{p:o.p,s:o.s,o:[o.c].concat(o.o.filter(function(x){return x!==o.c})),e:o.e}});
+  return Q.map(function(r){return{p:"ما نوع الكلمة المظلّلة؟",s:r[1],o:[NAMES[r[2]]].concat(["n","p","m","a"].filter(function(k){return k!==r[2]}).map(function(k){return NAMES[k]})),e:r[3]}})}
+function lessonHTML(){
+  if(typeof table==="function")try{table("all")}catch(e){}
+  var h="";
+  document.querySelectorAll("main > section.card:not(#quiz)").forEach(function(c){
+    if(c.querySelector("#print"))return;
+    var k=c.cloneNode(true);
+    if(c.querySelector("#panel")&&typeof LESSON!=="undefined"){
+      var t="";Object.keys(LESSON).forEach(function(key){var L=LESSON[key];
+        t+="<h3>"+L.t+"</h3><p>"+L.d+"</p><p><b>أمثلة:</b> "+L.ex.join("، ")+"</p><ul>"+L.s.map(function(x){return"<li>"+x+"</li>"}).join("")+"</ul><p><b>تنبيه:</b> "+L.tip+"</p>"});
+      k.innerHTML=t}
+    k.querySelectorAll("button,.tg,.mode,select,.tools").forEach(function(n){n.remove()});
+    k.querySelectorAll("[hidden]").forEach(function(n){n.removeAttribute("hidden")});
+    k.querySelectorAll("[id]").forEach(function(n){n.removeAttribute("id")});
+    h+=k.outerHTML});
+  return h}
+function buildPA(){
+  var pa=$("pa");if(!pa){pa=document.createElement("div");pa.id="pa";document.querySelector("main").appendChild(pa)}
+  var I=items(),q="",a="";
+  I.forEach(function(x,i){var o=x.o.slice(1);o.splice(i%x.o.length,0,x.o[0]);
+    q+="<div class='pq'><b>"+(i+1)+".</b> "+x.p+" "+x.s.replace("[[","<u>").replace("]]","</u>")+"<br>"+o.map(function(t,k){return LT[k]+") "+t}).join(" &nbsp; ")+"</div>";
+    a+="<tr><td>"+(i+1)+"</td><td>"+LT[i%x.o.length]+") "+x.o[0]+"</td><td>"+x.e+"</td></tr>"});
+  pa.innerHTML="<h1>"+document.title.split("–")[0]+"</h1><p>الاسم: ................................ &nbsp; التاريخ: ................</p>"+lessonHTML()+
+    "<div class='pb'></div><h2>التمارين ("+I.length+" سؤالًا)</h2>"+q+
+    "<div class='pb'></div><h2>الأجوبة والحلول</h2><table><thead><tr><th>رقم</th><th>الجواب</th><th>الحل</th></tr></thead><tbody>"+a+"</tbody></table>"}
+function go(){buildPA();window.print()}
+if(!$("print")&&$("ft"))$("ft").insertAdjacentHTML("afterend",'<div class="tg"><button id="pbtn">🖨 طباعة الدرس كاملًا (الشرح والتمارين والأجوبة)</button></div>');
+if($("pbtn"))$("pbtn").addEventListener("click",go);
+if($("print")){$("print").addEventListener("click",buildPA,true)}
+buildPA();
+if(/[?&]print/.test(location.search))(document.fonts?document.fonts.ready:Promise.resolve()).then(function(){setTimeout(function(){window.print()},600)});
+})();
+</script>
+</body>
+</html>

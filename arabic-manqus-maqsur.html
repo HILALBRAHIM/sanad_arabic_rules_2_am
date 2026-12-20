@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>الاسم المقصور والاسم المنقوص – السنة الثانية متوسط</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Readex+Pro:wght@400;500;700&family=Tajawal:wght@400;500;700;800&family=Noto+Naskh+Arabic:wght@400;700&display=swap">
+<style>
+:root{
+  --bg:#eef3fa;--line:#cfdcf0;--margin:#e08a8a;--card:#ffffff;--ink:#1b2a4a;--mute:#56648a;--bd:#d5deef;
+  --n:#0b7f80;--nb:#d9f1f1;--p:#b4451f;--pb:#fbe5da;--m:#5b3fb0;--mb:#e9e2fa;--a:#9a6a00;--ab:#fbefc9;
+  --ok:#17803d;--okb:#dcf3e3;--no:#b3261e;--nob:#fbe0de;
+  box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#121a2e;--line:#1d2842;--margin:#7a3a46;--card:#1a2440;--ink:#e8eefc;--mute:#9fb0d6;--bd:#2c3a5e;
+  --n:#5fd3d4;--nb:#0f3a3c;--p:#ffa982;--pb:#42221a;--m:#bba6ff;--mb:#2d2452;--a:#f2c75c;--ab:#3d3112;
+  --ok:#6fdc97;--okb:#12341f;--no:#ff9f98;--nob:#431a18}}
+:root[data-theme="dark"]{
+  --bg:#121a2e;--line:#1d2842;--margin:#7a3a46;--card:#1a2440;--ink:#e8eefc;--mute:#9fb0d6;--bd:#2c3a5e;
+  --n:#5fd3d4;--nb:#0f3a3c;--p:#ffa982;--pb:#42221a;--m:#bba6ff;--mb:#2d2452;--a:#f2c75c;--ab:#3d3112;
+  --ok:#6fdc97;--okb:#12341f;--no:#ff9f98;--nob:#431a18}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background-color:var(--bg);color:var(--ink);font-family:var(--f);font-size:20px;line-height:2.3;word-spacing:.14em;
+  background-image:none}
+main{max-width:760px;margin:0 auto;padding:28px 60px 60px 16px}
+h1{font-family:var(--f);font-size:clamp(34px,7vw,52px);line-height:1.3;margin:12px 0 4px}
+h1 .n{color:var(--n)}h1 .v{color:var(--p)}
+.sub{color:var(--mute);margin:0 0 22px}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:18px 20px;margin:0 0 18px}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px}
+.tabs button{font:inherit;font-weight:700;border:2px solid var(--bd);background:var(--card);color:var(--ink);padding:6px 16px;border-radius:999px;cursor:pointer}
+.tabs button[aria-selected="true"]{color:#fff;border-color:transparent}
+.tabs button[data-k="n"][aria-selected="true"]{background:var(--n)}
+.tabs button[data-k="p"][aria-selected="true"]{background:var(--p)}
+.tabs button[data-k="m"][aria-selected="true"]{background:var(--m)}
+.tabs button[data-k="a"][aria-selected="true"]{background:var(--a)}
+button:focus-visible{outline:3px solid var(--m);outline-offset:2px}
+.panel h2{font-family:var(--f);font-size:28px;margin:0 0 6px}
+.panel p{margin:4px 0 10px}
+.panel ul{margin:6px 0 12px;padding-inline-start:22px}
+.ex{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0}
+.ex span{padding:2px 14px;border-radius:8px;font-weight:700}
+.panel[data-k="n"] .ex span,.panel[data-k="n"] mark{background:var(--nb);color:var(--n)}
+.panel[data-k="p"] .ex span,.panel[data-k="p"] mark{background:var(--pb);color:var(--p)}
+.panel[data-k="m"] .ex span,.panel[data-k="m"] mark{background:var(--mb);color:var(--m)}
+.panel[data-k="a"] .ex span,.panel[data-k="a"] mark{background:var(--ab);color:var(--a)}
+mark{padding:0 6px;border-radius:6px;font-weight:700}
+.tip{border-inline-start:5px solid var(--n);padding:6px 12px;background:var(--nb);border-radius:8px;margin-top:10px}
+h2.sec{font-family:var(--f);font-size:30px;margin:26px 0 8px}
+.prog{height:10px;background:var(--line);border-radius:6px;overflow:hidden;margin:6px 0 14px}
+.prog i{display:block;height:100%;width:0;background:var(--n);transition:width .3s}
+.q{font-family:var(--f);font-size:clamp(24px,5vw,32px);line-height:2;margin:6px 0 12px}
+.q mark{background:var(--ab);color:var(--ink);outline:2px dashed var(--mute);outline-offset:2px}
+.opts{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+.opts button{font:inherit;font-weight:700;padding:10px 6px;border-radius:12px;border:2px solid var(--bd);background:var(--card);color:var(--ink);cursor:pointer}
+.opts button:disabled{cursor:default}
+.opts .right{background:var(--okb);border-color:var(--ok);color:var(--ok)}
+.opts .wrong{background:var(--nob);border-color:var(--no);color:var(--no)}
+.fb{min-height:3.6em;margin:12px 0 4px;padding:8px 12px;border-radius:10px}
+.fb.ok{background:var(--okb);color:var(--ok)}.fb.no{background:var(--nob);color:var(--no)}
+.go{font:inherit;font-weight:800;background:var(--ink);color:var(--bg);border:0;border-radius:12px;padding:8px 22px;cursor:pointer}
+.mode{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:10px}.mode button{font:inherit;font-weight:700;border:2px solid var(--bd);background:var(--card);color:var(--ink);padding:4px 14px;border-radius:999px;cursor:pointer}.mode button[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.go[hidden]{display:none}
+.score{font-size:22px;font-weight:800}
+.stats{display:flex;justify-content:space-between;color:var(--mute);font-weight:500}
+@media (max-width:520px){main{padding-inline:12px 56px}.opts{grid-template-columns:1fr 1fr}}
+
+:root{--f:"Readex Pro",Tajawal,"Segoe UI",Tahoma,sans-serif}
+main{max-width:720px;padding:28px 16px 60px}
+p,li,td,.fb{text-align:right}
+.tg{display:flex;gap:6px;flex-wrap:wrap;margin:8px 0}.tg button{font:inherit;font-weight:700;border:2px solid var(--bd);background:var(--card);color:var(--ink);padding:2px 14px;border-radius:999px;cursor:pointer}.tg button[aria-pressed="true"]{background:var(--ink);color:var(--bg)}
+.rd select{font:inherit;padding:2px 8px;border-radius:10px;border:2px solid var(--bd);background:var(--card);color:var(--ink)}
+#rdn{min-height:0;padding:0 12px}#rdn:empty{display:none}
+/*PM*/
+#pa{display:none}
+@media print{
+  body{background:#fff!important;color:#000!important;font-size:14px;line-height:2.1;word-spacing:.1em}
+  main>*:not(#pa){display:none!important}
+  #pa{display:block!important;max-width:none}
+  #pa *{background:transparent!important;color:#000!important;border-color:#000!important;box-shadow:none!important}
+  #pa h1{font-size:24px;margin:0 0 6px}#pa h2{font-size:19px;margin:14px 0 6px}#pa h3{font-size:16px;margin:8px 0 2px}
+  .pq{break-inside:avoid;margin:0 0 8px}.pb{break-before:page}
+  #pa .card{border:1px solid #000;border-radius:8px;padding:4px 12px;margin:0 0 10px}
+  #pa table{border-collapse:collapse;width:100%;min-width:0;font-size:12px}#pa th,#pa td{border:1px solid #000;padding:3px 6px;vertical-align:top}
+  #pa mark,#pa .chips span,#pa .ex span{border:1px solid #000;padding:0 6px;border-radius:6px}
+  #pa .step{display:block;margin:4px 0}#pa .num{display:inline-block;border:1px solid #000;border-radius:50%;width:24px;text-align:center;margin-inline-end:6px}
+}
+</style>
+</head>
+<body>
+<main>
+  <h1><span class="v">المقصور</span> و<span class="n">المنقوص</span></h1>
+  <div class="tg" id="ft" aria-label="نوع الخط"><button data-f="r" aria-pressed="true">خَطٌّ مُرِيحٌ</button><button data-f="t" aria-pressed="false">خَطٌّ بَسِيطٌ</button><button data-f="n" aria-pressed="false">خَطُّ النَّسْخِ</button></div>
+  <p class="sub">السنة الثانية متوسط · اللغة العربية · تعلّم القاعدة ثم جرّب نفسك</p>
+  <section class="card" aria-label="الدرس">
+    <div class="tabs" role="tablist" id="tabs">
+      <button role="tab" data-k="p" aria-selected="true">الاسم المقصور</button>
+      <button role="tab" data-k="m" aria-selected="false">الاسم المنقوص</button>
+      <button role="tab" data-k="n" aria-selected="false">الفرق بينهما</button>
+    </div>
+    <div id="panel" class="panel" role="tabpanel"></div>
+  </section>
+  <h2 class="sec">اختبر نفسك</h2>
+  <section class="card" id="quiz" aria-live="polite">
+    <div class="mode" id="mode"><button data-n="10">10 أسئلة</button><button data-n="25">25 سؤالًا</button><button data-n="50">50 سؤالًا</button><button data-n="100">100 سؤال</button></div>
+    <div class="stats"><span id="num"></span><span id="sc"></span></div>
+    <div class="prog"><i id="bar"></i></div>
+    <div class="q" id="pr" style="font-size:19px;font-family:inherit;font-weight:700;margin:0"></div>
+    <div class="q" id="q"></div>
+    <div class="opts" id="opts"></div>
+    <div class="fb" id="fb"></div>
+    <button class="go" id="next" hidden>التالي</button>
+  </section>
+</main>
+<script>
+var LESSON={
+p:{t:"الاسم المقصور",d:"اسم معرب آخره ألف لازمة قبلها فتحة، وتُكتب ألفًا (ا) أو ألفًا مقصورة (ى).",
+ ex:["الفتى","العصا","مصطفى","الهدى","المستشفى"],
+ s:["آخره ألف لازمة: الفتى، العصا، الدنيا.","يُرفع بضمة مقدرة على الألف منع من ظهورها التعذر.","يُنصب بفتحة مقدرة على الألف منع من ظهورها التعذر.","يُجر بكسرة مقدرة على الألف منع من ظهورها التعذر."],
+ tip:"التعذر: يتعذر نطق الحركة على الألف، فلا تظهر في الرفع ولا النصب ولا الجر."},
+m:{t:"الاسم المنقوص",d:"اسم معرب آخره ياء لازمة مكسور ما قبلها.",
+ ex:["القاضي","الداعي","الهادي","الراعي","المحامي"],
+ s:["آخره ياء لازمة قبلها كسرة: القاضي، الساعي.","يُرفع بضمة مقدرة على الياء منع من ظهورها الثقل.","يُجر بكسرة مقدرة على الياء منع من ظهورها الثقل.","يُنصب بفتحة ظاهرة: رأيتُ القاضيَ."],
+ tip:"الثقل: يثقل النطق بالضمة أو الكسرة على الياء. أما الفتحة فخفيفة فتظهر."},
+n:{t:"الفرق بينهما",d:"انظر إلى آخر الاسم وإلى الحرف الذي قبله:",
+ ex:["الفتى ← مقصور","القاضي ← منقوص","الكتاب ← غير ذلك","الكرسيّ ← غير ذلك"],
+ s:["المقصور: آخره ألف، وتقدَّر علاماته الثلاث للتعذر.","المنقوص: آخره ياء قبلها كسرة، وتقدَّر الضمة والكسرة للثقل وتظهر الفتحة.","إن كانت الياء مشددة (الكرسيّ، العربيّ) أو ساكنًا ما قبلها فليس منقوصًا، وتظهر علاماته كلها.","الاسم الصحيح الآخر (كتاب، قلم) تظهر علاماته كلها."],
+ tip:"حدّد موقع الكلمة في الجملة: فاعل أو مبتدأ (رفع)، مفعول به (نصب)، بعد حرف جر (جر)."}
+};
+var tabs=document.getElementById("tabs"),panel=document.getElementById("panel");
+function show(k){
+  var L=LESSON[k];panel.setAttribute("data-k",k);
+  tabs.querySelectorAll("button").forEach(function(b){b.setAttribute("aria-selected",b.dataset.k===k)});
+  panel.innerHTML="<h2>"+L.t+"</h2><p>"+L.d+"</p><div class='ex'>"+L.ex.map(function(x){return"<span>"+x+"</span>"}).join("")+
+   "</div><p><strong>علاماته:</strong></p><ul>"+L.s.map(function(x){return"<li>"+x+"</li>"}).join("")+"</ul><div class='tip'>"+L.tip+"</div>";
+}
+tabs.addEventListener("click",function(e){var b=e.target.closest("button");if(b)show(b.dataset.k)});
+show("p");
+
+var Q=[["c1", "ذهبَ [[الفتى]] إلى النادي."], ["c1", "استندَ الشيخُ على [[العصا]]."], ["c1", "حضرَ [[مصطفى]] مبكرًا."], ["c1", "اتّبعِ [[الهدى]] تفلحْ."], ["c1", "نحنُ نعيشُ في [[الدنيا]]."], ["c1", "زرتُ [[المستشفى]] أمسِ."], ["c1", "رعتِ الأغنامُ في [[المرعى]]."], ["c1", "جاءتْ [[سلمى]] بالهديةِ."], ["c1", "نسعى إلى [[الرضا]]."], ["c1", "سمعتُ [[الصدى]] في الجبلِ."], ["c1", "كلّمَ اللهُ [[موسى]]."], ["c1", "حضرتُ [[المنتدى]] الثقافيَّ."], ["c1", "اتّبعَ الإنسانُ [[الهوى]] فضلَّ."], ["c1", "نظرتُ إلى [[المدى]] الواسعِ."], ["c2", "حكمَ [[القاضي]] بالعدلِ."], ["c2", "أجابَ [[الداعي]] الدعوةَ."], ["c2", "اللهُ [[الهادي]] إلى الصراطِ."], ["c2", "احترمتُ [[الراعي]] الأمينَ."], ["c2", "كافأتِ المدرسةُ [[الساعي]] إلى العلمِ."], ["c2", "سلّمتُ على [[الماشي]] في الطريقِ."], ["c2", "التلميذُ [[الواعي]] يحبُّ المطالعةَ."], ["c2", "دافعَ [[المحامي]] عن المتهمِ."], ["c2", "عاقبَ القاضي [[الجاني]]."], ["c2", "شكرتُ [[الباني]] للمسجدِ."], ["c2", "ناولني [[الساقي]] كأسًا."], ["c2", "نادى [[المنادي]] في الناسِ."], ["c2", "نجا [[الناجي]] من الحادثِ."], ["c2", "عادَ [[الغازي]] إلى وطنِه."], ["c3", "وضعتُ [[الكتابَ]] على الطاولةِ."], ["c3", "جلستُ على [[الكرسيِّ]]."], ["c3", "حضرَ [[المعلمُ]] مبكرًا."], ["c3", "كتبتُ بـ[[القلمِ]] الأزرقِ."], ["c3", "سبحتُ في [[البحرِ]]."], ["c3", "الطالبُ [[العربيُّ]] مجتهدٌ."], ["c3", "هو [[جزائريٌّ]] أصيلٌ."], ["c3", "احترمتُ الرجلَ [[الوطنيَّ]]."], ["c3", "ذهبَ [[الولدُ]] إلى المدرسةِ."], ["c3", "فتحَ [[الطالبُ]] الكتابَ."], ["c3", "سقيتُ [[الشجرةَ]]."], ["c3", "زرتُ [[الحديقةَ]] العامةَ."], ["ar", "[[الفتى]] مجتهدٌ."], ["ar", "سقطتِ [[العصا]] من يدي."], ["ar", "حضرَ [[مصطفى]] الحفلَ."], ["ar", "نفعَ [[الهدى]] صاحبَه."], ["ar", "نجحتْ [[ليلى]] في الامتحانِ."], ["ar", "ازدحمَ [[المستشفى]] بالمرضى."], ["ar", "اخضرَّ [[المرعى]] بعد المطرِ."], ["ar", "ارتفعَ [[الصدى]] في الوادي."], ["ar", "حضرَ [[موسى]] الدرسَ."], ["ar", "[[الرضا]] خيرُ زادٍ."], ["an", "احترمتُ [[الفتى]] المجتهدَ."], ["an", "أمسكَ الشيخُ [[العصا]]."], ["an", "رأيتُ [[مصطفى]] في السوقِ."], ["an", "اتّبعتُ [[الهدى]]."], ["an", "زرتُ [[ليلى]] أمسِ."], ["an", "بنوا [[المستشفى]] الجديدَ."], ["an", "رعتِ الأغنامُ [[المرعى]]."], ["an", "سمعتُ [[الصدى]]."], ["an", "كلّمَ اللهُ [[موسى]]."], ["an", "ذمَّ الزاهدُ [[الدنيا]]."], ["aj", "سلّمتُ على [[الفتى]]."], ["aj", "اتّكأَ الشيخُ على [[العصا]]."], ["aj", "سلّمتُ على [[مصطفى]]."], ["aj", "اهتديتُ بـ[[الهدى]]."], ["aj", "مررتُ بـ[[ليلى]]."], ["aj", "دخلتُ إلى [[المستشفى]]."], ["aj", "سرتُ في [[المرعى]]."], ["aj", "تحدّثتُ مع [[موسى]]."], ["aj", "نظرتُ إلى [[المدى]]."], ["aj", "جلستُ مع [[سلمى]]."], ["yr", "[[القاضي]] عادلٌ."], ["yr", "حضرَ [[الداعي]] مبكرًا."], ["yr", "[[الهادي]] هو اللهُ."], ["yr", "عادَ [[الراعي]] بغنمِه."], ["yr", "وصلَ [[الساعي]] أولًا."], ["yr", "مشى [[الماشي]] بهدوءٍ."], ["yr", "فازَ [[المحامي]] بالقضيةِ."], ["yr", "هربَ [[الجاني]] ليلًا."], ["yr", "بنى [[الباني]] الجدارَ."], ["yr", "جاءَ [[الساقي]] بالماءِ."], ["yn", "احترمتُ [[القاضيَ]]."], ["yn", "أجبتُ [[الداعيَ]]."], ["yn", "رأيتُ [[الراعيَ]]."], ["yn", "كافأتُ [[الساعيَ]]."], ["yn", "ساعدتُ [[الماشيَ]]."], ["yn", "شكرتُ [[المحاميَ]]."], ["yn", "عاقبَ القاضي [[الجانيَ]]."], ["yn", "رأيتُ [[البانيَ]]."], ["yn", "ناديتُ [[الساقيَ]]."], ["yn", "سمعتُ [[المناديَ]]."], ["yj", "سلّمتُ على [[القاضي]]."], ["yj", "استجبتُ إلى [[الداعي]]."], ["yj", "اهتديتُ بـ[[الهادي]]."], ["yj", "ذهبتُ إلى [[الراعي]]."], ["yj", "تقدّمتُ إلى [[الساعي]]."], ["yj", "مررتُ بـ[[الماشي]]."], ["yj", "تحدّثتُ مع [[المحامي]]."], ["yj", "تبرّأتُ من [[الجاني]]."], ["yj", "أصغيتُ إلى [[المنادي]]."], ["yj", "أشرتُ إلى [[الباني]]."]];
+
+var KIND=["اسم مقصور","اسم منقوص","ليس مقصورًا ولا منقوصًا"];
+var MARK={r:"ضمة",n:"فتحة",j:"كسرة"},CASE={r:"رفع",n:"نصب",j:"جر"};
+function build(row){
+  var t=row[0],s=row[1],w=s.match(/\[\[(.*?)\]\]/)[1],o={s:s,w:w};
+  if(t.charAt(0)==="c"){
+    var c=+t.charAt(1)-1;o.p="ما نوع الاسم المظلّل؟";o.o=KIND.slice();o.c=KIND[c];
+    o.e="«"+w+"» "+[
+     "اسم مقصور: آخره ألف لازمة قبلها فتحة.",
+     "اسم منقوص: آخره ياء لازمة مكسور ما قبلها.",
+     "ليس مقصورًا (ليس آخره ألفًا لازمة) وليس منقوصًا (ليس آخره ياء لازمة مكسورًا ما قبلها)، فتظهر علاماته."][c];
+    return o;
+  }
+  var k=t.charAt(0),cs=t.charAt(1),m=MARK[cs],why=k==="a"?"للتعذر":"للثقل",L=k==="a"?"الألف":"الياء";
+  o.p="ما علامة إعراب الاسم المظلّل؟";
+  if(k==="y"&&cs==="n"){o.c="فتحة ظاهرة"}else{o.c=m+" مقدرة "+why}
+  var pool=[m+" مقدرة للتعذر",m+" مقدرة للثقل",m+" ظاهرة",{r:"كسرة",n:"ضمة",j:"فتحة"}[cs]+" ظاهرة"];
+  o.o=[o.c].concat(pool.filter(function(x){return x!==o.c})).slice(0,4);
+  o.e="«"+w+"» "+(k==="a"?"اسم مقصور":"اسم منقوص")+" في محل "+CASE[cs]+"، فعلامة "+CASE[cs]+"ه "+(o.c==="فتحة ظاهرة"?"فتحة ظاهرة على الياء.":m+" مقدرة على "+L+" منع من ظهورها "+(k==="a"?"التعذر":"الثقل")+".");
+  return o;
+}
+function shuffle(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t}return a}
+var order,i,score,done,N=10,cur;
+var el=function(id){return document.getElementById(id)};
+function start(n){
+  if(n)N=n;
+  el("mode").querySelectorAll("button").forEach(function(b){b.setAttribute("aria-pressed",+b.dataset.n===N)});
+  order=shuffle(Q).slice(0,N).map(build);i=0;score=0;load();
+}
+function load(){
+  done=false;cur=order[i];
+  el("num").textContent="السؤال "+(i+1)+" من "+order.length;
+  el("sc").textContent="النقاط: "+score;
+  el("bar").style.width=(i/order.length*100)+"%";
+  el("pr").textContent=cur.p;
+  el("q").innerHTML=cur.s.replace("[[","<mark>").replace("]]","</mark>");
+  el("opts").innerHTML=(cur.o.length===3?cur.o:shuffle(cur.o)).map(function(x){return"<button>"+x+"</button>"}).join("");
+  el("opts").style.gridTemplateColumns=cur.o.length===3?"1fr":"";
+  el("fb").textContent="";el("fb").className="fb";el("next").hidden=true;
+}
+el("opts").addEventListener("click",function(e){
+  var b=e.target.closest("button");if(!b||done)return;done=true;
+  var ok=b.textContent===cur.c;if(ok)score++;
+  el("opts").querySelectorAll("button").forEach(function(x){
+    x.disabled=true;
+    if(x.textContent===cur.c)x.classList.add("right");else if(x===b)x.classList.add("wrong")});
+  el("fb").className="fb "+(ok?"ok":"no");
+  el("fb").textContent=(ok?"أحسنت! ":"الجواب الصحيح: "+cur.c+". ")+cur.e;
+  el("sc").textContent="النقاط: "+score;
+  el("next").hidden=false;el("next").textContent=(i===order.length-1)?"عرض النتيجة":"التالي";el("next").focus();
+});
+el("next").addEventListener("click",function(){
+  if(el("next").dataset.end){el("next").dataset.end="";start();return}
+  if(i<order.length-1){i++;load();return}
+  el("bar").style.width="100%";
+  var pct=Math.round(score/order.length*100);
+  el("pr").textContent="";
+  el("q").innerHTML="<span class='score'>"+score+" / "+order.length+"</span><br>"+(pct>=85?"ممتاز! أتقنتَ المقصور والمنقوص.":pct>=60?"جيد! راجع الدرس وأعد المحاولة.":"لا بأس، اقرأ الدرس مرة أخرى ثم حاول من جديد.");
+  el("opts").innerHTML="";el("fb").textContent="";el("fb").className="fb";
+  el("next").textContent="إعادة الاختبار";el("next").dataset.end="1";
+});
+el("mode").addEventListener("click",function(e){var b=e.target.closest("button");if(b)start(+b.dataset.n)});
+start(10);
+
+(function(){
+var $=function(i){return document.getElementById(i)};
+var FS={r:'"Readex Pro",Tajawal,"Segoe UI",Tahoma,sans-serif',t:'Tajawal,"Segoe UI",Tahoma,sans-serif',n:'"Noto Naskh Arabic","Traditional Arabic",serif'};
+$("ft").addEventListener("click",function(e){var b=e.target.closest("button");if(!b)return;
+  document.documentElement.style.setProperty("--f",FS[b.dataset.f]);
+  $("ft").querySelectorAll("button").forEach(function(x){x.setAttribute("aria-pressed",x===b)})});
+})();
+
+/*PM*/
+(function(){
+var $=function(i){return document.getElementById(i)},LT=["أ","ب","ج","د"];
+function items(){
+  if(typeof QS!=="undefined")return QS.map(function(x){return{p:x.p,s:x.s,o:x.o,e:x.e}});
+  if(typeof build==="function"&&typeof Q!=="undefined")return Q.map(function(r){var o=build(r);return{p:o.p,s:o.s,o:[o.c].concat(o.o.filter(function(x){return x!==o.c})),e:o.e}});
+  return Q.map(function(r){return{p:"ما نوع الكلمة المظلّلة؟",s:r[1],o:[NAMES[r[2]]].concat(["n","p","m","a"].filter(function(k){return k!==r[2]}).map(function(k){return NAMES[k]})),e:r[3]}})}
+function lessonHTML(){
+  if(typeof table==="function")try{table("all")}catch(e){}
+  var h="";
+  document.querySelectorAll("main > section.card:not(#quiz)").forEach(function(c){
+    if(c.querySelector("#print"))return;
+    var k=c.cloneNode(true);
+    if(c.querySelector("#panel")&&typeof LESSON!=="undefined"){
+      var t="";Object.keys(LESSON).forEach(function(key){var L=LESSON[key];
+        t+="<h3>"+L.t+"</h3><p>"+L.d+"</p><p><b>أمثلة:</b> "+L.ex.join("، ")+"</p><ul>"+L.s.map(function(x){return"<li>"+x+"</li>"}).join("")+"</ul><p><b>تنبيه:</b> "+L.tip+"</p>"});
+      k.innerHTML=t}
+    k.querySelectorAll("button,.tg,.mode,select,.tools").forEach(function(n){n.remove()});
+    k.querySelectorAll("[hidden]").forEach(function(n){n.removeAttribute("hidden")});
+    k.querySelectorAll("[id]").forEach(function(n){n.removeAttribute("id")});
+    h+=k.outerHTML});
+  return h}
+function buildPA(){
+  var pa=$("pa");if(!pa){pa=document.createElement("div");pa.id="pa";document.querySelector("main").appendChild(pa)}
+  var I=items(),q="",a="";
+  I.forEach(function(x,i){var o=x.o.slice(1);o.splice(i%x.o.length,0,x.o[0]);
+    q+="<div class='pq'><b>"+(i+1)+".</b> "+x.p+" "+x.s.replace("[[","<u>").replace("]]","</u>")+"<br>"+o.map(function(t,k){return LT[k]+") "+t}).join(" &nbsp; ")+"</div>";
+    a+="<tr><td>"+(i+1)+"</td><td>"+LT[i%x.o.length]+") "+x.o[0]+"</td><td>"+x.e+"</td></tr>"});
+  pa.innerHTML="<h1>"+document.title.split("–")[0]+"</h1><p>الاسم: ................................ &nbsp; التاريخ: ................</p>"+lessonHTML()+
+    "<div class='pb'></div><h2>التمارين ("+I.length+" سؤالًا)</h2>"+q+
+    "<div class='pb'></div><h2>الأجوبة والحلول</h2><table><thead><tr><th>رقم</th><th>الجواب</th><th>الحل</th></tr></thead><tbody>"+a+"</tbody></table>"}
+function go(){buildPA();window.print()}
+if(!$("print")&&$("ft"))$("ft").insertAdjacentHTML("afterend",'<div class="tg"><button id="pbtn">🖨 طباعة الدرس كاملًا (الشرح والتمارين والأجوبة)</button></div>');
+if($("pbtn"))$("pbtn").addEventListener("click",go);
+if($("print")){$("print").addEventListener("click",buildPA,true)}
+buildPA();
+if(/[?&]print/.test(location.search))(document.fonts?document.fonts.ready:Promise.resolve()).then(function(){setTimeout(function(){window.print()},600)});
+})();
+</script>
+</body>
+</html>
